@@ -199,36 +199,36 @@ nice and clean development environment that you can further customize to your he
       ```bash
       python3 get-pip.py
       ```
-    
-- [ ] virtualenv
 
 - [ ] kite
+  Kite is an AI assistant giving developers 'superpowers'.
+  * Go to https://www.kite.com/download/ and follow on-screen instructions
 
  
- ### Choosing an IDE
+### Choosing an IDE
 Choosing the right IDE is very important for an aspiring Python developer.
 
+My personal preference goes to PyCharm:
+* JetBrains Pycharm
+  JetBrains is most well-known for creating IntelliJ (IDEA), which focuses mostly on JVM development (Java, Kotlin, 
+  Scala, etc.). They also offer an IDE for Python Developers; they call it __THE__ IDE for [Python] Developers. 
+  
+  My personal favorite feature of PyCharm is how well it integrates your Development Environment, Terminal, Version 
+  Control (i.e. GIT), as well as the built-in management for Python virtual environments.
+  
+  Pycharm is available in 3 different versions:
+  * [Professional (Free trial)](https://www.jetbrains.com/pycharm/download/#section=mac)   
+      Comes with the most extensive features. Meant for both Scientific and Web Python development. With support for 
+      HTML, JS, and SQL.
+  * [Community Edition (Free, open-source) - a.k.a. CE](https://www.jetbrains.com/pycharm/download/#section=mac)  
+      For pure Python development. Although very feature rich, some of the more exclusive features from the 
+      Professional version are missing. The Community Edition is recommended for the beginner levels; when first 
+      learning Python, you will not 
+  * [Educational (Free, open-source) - a.k.a. Edu](https://www.jetbrains.com/pycharm-edu/)  
+      A Professional Tool to Learn and Teach Programming with Python
+
 There are several options for IDEs.
- * JetBrains Pycharm
-    JetBrains is most well-known for creating IntelliJ (IDEA), which focuses mostly on JVM development (Java, Kotlin, 
-    Scala, etc.). They also offer an IDE for Python Developers; they call it __THE__ IDE for [Python] Developers. 
-    
-    My personal favorite feature of PyCharm is how well it integrates your Development Environment, Terminal, Version 
-    Control (i.e. GIT), as well as the built-in management for Python virtual environments.
-    
-    Pycharm is available in 3 different versions:
-    * [Professional (Free trial)](https://www.jetbrains.com/pycharm/download/#section=mac)   
-        Comes with the most extensive features. Meant for both Scientific and Web Python development. With support for 
-        HTML, JS, and SQL.
-    * [Community Edition (Free, open-source) - a.k.a. CE](https://www.jetbrains.com/pycharm/download/#section=mac)  
-        For pure Python development. Although very feature rich, some of the more exclusive features from the 
-        Professional version are missing. The Community Edition is recommended for the beginner levels; when first 
-        learning Python, you will not 
-    * [Educational (Free, open-source) - a.k.a. Edu](https://www.jetbrains.com/pycharm-edu/)  
-        A Professional Tool to Learn and Teach Programming with Python
- 
  * Sublime Text
-    
  * Microsoft Visual Studio Code
  * Microsoft Visual Studio
  * Atom
