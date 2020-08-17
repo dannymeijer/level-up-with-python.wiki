@@ -1,4 +1,4 @@
-Section 1: setting up!
+ Section 1: setting up!
 ===========
 
 This section explains how to get set up your machine to follow along
