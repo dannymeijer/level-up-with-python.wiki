@@ -185,8 +185,7 @@ nice and clean development environment that you can further customize to your he
       ```
       You should get a response that looks like this: `Python 3.8.5`
 
-- [ ] Python package manager - i.e. `pip`
-    some text...  
+- [ ] Python package manager - i.e. `pip`  
        
     To install:  
     
@@ -200,7 +199,7 @@ nice and clean development environment that you can further customize to your he
       python3 get-pip.py
       ```
 
-- [ ] kite
+- [ ] kite  
   Kite is an AI assistant giving developers 'superpowers'.
   * Go to https://www.kite.com/download/ and follow on-screen instructions
 
